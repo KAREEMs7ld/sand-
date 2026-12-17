@@ -1,0 +1,18 @@
+name: SandboxCPVP
+version: '1.0'
+main: me.sandbox.SandboxMain
+api-version: '26.3'
+commands:
+  sandbox:
+    description: Desert CPVP arena
+    usage: /sandbox [leave|reset]
+  resetkit:
+    description: Gives you a fresh sandbox kit (only inside the sandbox)
+    usage: /resetkit
+    aliases: [kitreset, reset]
+permissions:
+  sandbox.admin:
+    default: op
+  sandbox.bypass:
+    description: Use blocked commands inside the sandbox
+    default: false
